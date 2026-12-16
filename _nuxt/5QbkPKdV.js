@@ -1,0 +1,1 @@
+import{C as e,V as t,p as n}from"./D3AWnJim.js";import{t as r}from"./D24I1k03.js";var i=e({__name:`index`,setup(e){return(e,i)=>(t(),n(r,{page:1}))}}),a={};typeof a==`function`&&a(i);var o=i;export{o as default};

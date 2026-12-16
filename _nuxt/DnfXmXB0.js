@@ -1,0 +1,1 @@
+import{C as e,V as t,p as n,vt as r}from"./D3AWnJim.js";import{ot as i}from"./DHWLZ6YG.js";import{t as a}from"./D24I1k03.js";var o=e({__name:`index`,setup(e){let o=i(),s=String(o.params.category);return(e,i)=>(t(),n(a,{page:1,"category-slug":r(s)},null,8,[`category-slug`]))}}),s={};typeof s==`function`&&s(o);var c=o;export{c as default};
